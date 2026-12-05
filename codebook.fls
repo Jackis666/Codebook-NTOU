@@ -332,6 +332,18 @@ INPUT Computational Geometry\closet pair.cpp
 INPUT .\Computational Geometry\minEnclosingCircle.cpp
 INPUT .\Computational Geometry\minEnclosingCircle.cpp
 INPUT Computational Geometry\minEnclosingCircle.cpp
+INPUT .\計算幾何\default.code
+INPUT .\計算幾何\default.code
+INPUT 計算幾何\default.code
+INPUT .\計算幾何\convexhull.code
+INPUT .\計算幾何\convexhull.code
+INPUT 計算幾何\convexhull.code
+INPUT .\計算幾何\旋轉卡尺.code
+INPUT .\計算幾何\旋轉卡尺.code
+INPUT 計算幾何\旋轉卡尺.code
+INPUT .\計算幾何\判斷點.code
+INPUT .\計算幾何\判斷點.code
+INPUT 計算幾何\判斷點.code
 INPUT .\flow\km.cpp
 INPUT .\flow\km.cpp
 INPUT flow\km.cpp
