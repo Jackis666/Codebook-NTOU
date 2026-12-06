@@ -1,0 +1,34 @@
+Circle diameter(Pt a,Pt b){ //ab 為直徑建圓
+    return Circle((a+b)/2,norm(a-b)/2);}
+Circle circumcircle(Pt a,Pt b,Pt c){//三不共線點外接圓
+    Pt u=b-a,v=c-a;
+    ld d=2*(u^v);
+    if(sgn(d)==0){
+        ld ab=norm2(a-b),ac=norm2(a-c),bc=norm2(b-c);
+        if(ab>=ac && ab>=bc) return diameter(a,b);
+        if(ac>=bc) return diameter(a,c);
+        return diameter(b,c);
+    }
+    Pt o=a+(perp(u)*norm2(v)-perp(v)*norm2(u))/d;
+    return Circle(o,norm(a-o));
+}
+Circle mec(vector<Pt> &tbl){ //最小圓覆蓋
+    int n=tbl.size();
+    random_device rd;
+    mt19937_64 rng(rd());
+    shuffle(tbl.begin(),tbl.end(),rng);
+    Circle cir(tbl[0],0);
+    for(int i=1;i<n;i++){
+        if(cir.inside(tbl[i])) continue;
+        cir=Circle(tbl[i],0);
+        for(int j=0;j<i;j++){
+            if(cir.inside(tbl[j])) continue;
+            cir=diameter(tbl[i],tbl[j]);
+            for(int k=0;k<j;k++){
+                if(cir.inside(tbl[k])) continue;
+                cir=circumcircle(tbl[i],tbl[j],tbl[k]);
+            }
+        }
+    }
+    return cir;
+}

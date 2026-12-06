@@ -40,6 +40,7 @@ struct Line{
     return ang<L.ang;
 }};
 struct Circle{
-  Pt o;ld r;
-  Circle(Pt _o=Pt(0,0), ld _r=0):o(_o),r(_r){}
+    Pt o;ld r;
+    Circle(Pt _o=Pt(0,0), ld _r=0):o(_o),r(_r){}
+    bool inside(Pt &a){return sgn(norm(a-o)-r)<=0;}
 };
