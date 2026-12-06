@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.1.15)  17 OCT 2026 21:25
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.1.15)  6 DEC 2026 00:13
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -723,13 +723,19 @@ Package fancyhdr Warning: \footskip is too small (0.0pt):
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[8]) (Computational Geometry/minEnclosingCircle.cpp) (flow/km.cpp) (flow/dinic.cpp
+[8]) (Computational Geometry/minEnclosingCircle.cpp) (計算幾何/default.code) (計算幾何/convexhull.code
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[9]) (flow/hungarian.cpp) (flow/最小花費最大流SPFA.cpp) (graph/conclusion.tex
+[9]) (計算幾何/旋轉卡尺.code) (計算幾何/判斷點.code) (flow/km.cpp) (flow/dinic.cpp
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[10]) (flow/hungarian.cpp) (flow/最小花費最大流SPFA.cpp) (graph/conclusion.tex
 Underfull \hbox (badness 10000) in paragraph at lines 2--11
 
  []
@@ -739,72 +745,62 @@ Underfull \hbox (badness 10000) in paragraph at lines 11--23
 
  []
 
+) (string/KMP.cpp
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[11]) (string/zvalue.cpp) (string/馬拉車.cpp) (string/minRotation.cpp) (string/SAIS.cpp) (string/trie.cpp
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[12]) (string/ACautomata.cpp) (math/basic.cpp) (math/pow.cpp) (math/bigmath.cpp
+
+Package fancyhdr Warning: \footskip is too small (0.0pt): 
+(fancyhdr)                Make it at least 3.60004pt, for example:
+(fancyhdr)                \setlength{\footskip}{3.60004pt}.
+
+[13]) (math/Prime.cpp) (math/exgcd.cpp) (math/phi.cpp
+Missing character: There is no φ in font [.fonts/ttf/Monaco-Regular]/OT:language=dflt;!
 )
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[10] (string/KMP.cpp) (string/zvalue.cpp) (string/馬拉車.cpp) (string/minRotation.cpp) (string/SAIS.cpp) (string/trie.cpp
-
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
-(fancyhdr)                Make it at least 3.60004pt, for example:
-(fancyhdr)                \setlength{\footskip}{3.60004pt}.
-
-[11]) (string/ACautomata.cpp) (math/basic.cpp) (math/pow.cpp)
-
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
-(fancyhdr)                Make it at least 3.60004pt, for example:
-(fancyhdr)                \setlength{\footskip}{3.60004pt}.
-
-[12] (math/bigmath.cpp) (math/Prime.cpp) (math/exgcd.cpp) (math/phi.cpp
-
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
-(fancyhdr)                Make it at least 3.60004pt, for example:
-(fancyhdr)                \setlength{\footskip}{3.60004pt}.
-
-[13]
+[14] (math/euler.cpp
 Missing character: There is no φ in font [.fonts/ttf/Monaco-Regular]/OT:language=dflt;!
-) (math/euler.cpp
-Missing character: There is no φ in font [.fonts/ttf/Monaco-Regular]/OT:language=dflt;!
-) (math/miller_rabin.cpp) (math/pollard_rho.cpp) (math/FFT.cpp
+) (math/miller_rabin.cpp) (math/pollard_rho.cpp) (math/FFT.cpp) (math/josephus.cpp) (math/指數塔.cpp) (math/BSGS.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[14]) (math/josephus.cpp) (math/指數塔.cpp) (math/BSGS.cpp) (math/DiscreteSqrt.cpp) (math/theorem.tex
+[15]) (math/DiscreteSqrt.cpp) (math/theorem.tex
 
 Package amsmath Warning: Foreign command \atopwithdelims;
 (amsmath)                \frac or \genfrac should be used instead
 (amsmath)                 on input line 12.
 
+) (useful/areaofrect.cpp
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[15]) (useful/areaofrect.cpp) (basic/run.bat) (basic/run.sh) (basic/對拍.py)
+[16]) (basic/run.bat) (basic/run.sh) (basic/對拍.py)
 File: photo/mygo_frame_haruhikage.jpeg Graphic file (type bmp)
 <photo/mygo_frame_haruhikage.jpeg>
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
 (fancyhdr)                \setlength{\footskip}{3.60004pt}.
 
-[16]
-
-Package fancyhdr Warning: \footskip is too small (0.0pt): 
-(fancyhdr)                Make it at least 3.60004pt, for example:
-(fancyhdr)                \setlength{\footskip}{3.60004pt}.
-
-[17
-
-]
+[17]
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 3.60004pt, for example:
@@ -829,12 +825,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 21311 strings out of 402986
- 460692 string characters out of 5447675
- 2200115 words of memory out of 5000000
- 49494 multiletter control sequences out of 15000+600000
+ 21364 strings out of 402986
+ 462065 string characters out of 5447675
+ 2200113 words of memory out of 5000000
+ 49534 multiletter control sequences out of 15000+600000
  634471 words of font info for 98 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 84i,12n,94p,441b,1731s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,12n,94p,441b,1774s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on codebook.xdv (19 pages, 1622588 bytes).
+Output written on codebook.xdv (19 pages, 1718356 bytes).
